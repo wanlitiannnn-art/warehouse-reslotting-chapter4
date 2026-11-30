@@ -1,0 +1,2 @@
+inst,algo,OrderDist0,pickingDist0,replenishDist0,maxAdjustNum,iter,timeCost1,pickingDist,replenishDist,orderDist,taskDist,linkDist1,adjustDist1,rate1(%),timeCost2,linkDist2,adjustDist2,rate2(%),timeCost,adjustNum,totalDist,rate(%)
+202506,AlnsVnd,775428.32,678405.34,97022.98,2999,2292,600.39,497342.40,75427.78,572770.18,61437.20,19815.96,81253.16,15.66,0.60,19763.96,81201.16,0.26,600.99,2200,653971.34,15.66

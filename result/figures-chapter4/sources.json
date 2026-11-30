@@ -1,0 +1,49 @@
+{
+  "data_root": "data/book",
+  "first_stage_seconds": 600,
+  "independent_csv": {
+    "202501": "result/multi-cycle-202501-202506/result.csv",
+    "202502": "result/202501-202502/result.csv",
+    "202503": "result/202503/result.csv",
+    "202504": "result/202504/result.csv",
+    "202505": "result/202505/result.csv",
+    "202506": "result/202506/result.csv"
+  },
+  "continuous_csv": "result/multi-cycle-202501-202506/result.csv",
+  "shared_first_period": {
+    "month": "202501",
+    "plan": "result/multi-cycle-202501-202506/sols/202501-AlnsVnd.txt",
+    "separate_independent_csv": "result/202501-202502/result.csv"
+  },
+  "route_example": {
+    "month": "202504",
+    "order_line": 2620,
+    "type": "pick",
+    "before": 294.42,
+    "after": 219.22
+  },
+  "common_baseline": 4132933.3,
+  "cumulative_reduction_percent": {
+    "各期独立重排": [
+      16.338842418864562,
+      15.996156434048725,
+      16.554718168649618,
+      16.384469121175105,
+      16.300155718607435,
+      16.18065116124665
+    ],
+    "连续多期重排": [
+      16.338842418864562,
+      19.070283164111977,
+      21.54969597956319,
+      22.480006383319807,
+      23.32960649845409,
+      23.742842402029552
+    ]
+  },
+  "first_period_plan_replay_picking_reduction_percent": {
+    "202502": 9.040414657216733,
+    "202504": 4.287893564795809,
+    "202506": 3.5785641669634938
+  }
+}

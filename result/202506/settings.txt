@@ -1,0 +1,12 @@
+mode=case-study
+selection=202506
+implementation=Python
+max_unit_moves=20
+max_route_distance=10000
+move_ratio=0.3
+seed=42
+data_root=data/book
+ALNS_seconds=600.0
+ALNS_max_iterations=1000000
+RLS_seconds=60
+RLS_max_iterations=200

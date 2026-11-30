@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "layout": "original geometry, regenerated location codes",
+  "inventory_and_orders": "synthetic",
+  "storage_locations": 9996,
+  "periods": [
+    {
+      "month": "202501",
+      "orders": 2200,
+      "replenishment_orders": 242,
+      "empty_storage_locations": 2199
+    },
+    {
+      "month": "202502",
+      "orders": 2500,
+      "replenishment_orders": 275,
+      "empty_storage_locations": 2599
+    },
+    {
+      "month": "202503",
+      "orders": 3400,
+      "replenishment_orders": 374,
+      "empty_storage_locations": 3299
+    },
+    {
+      "month": "202504",
+      "orders": 2800,
+      "replenishment_orders": 308,
+      "empty_storage_locations": 3099
+    },
+    {
+      "month": "202505",
+      "orders": 3000,
+      "replenishment_orders": 330,
+      "empty_storage_locations": 2999
+    },
+    {
+      "month": "202506",
+      "orders": 3200,
+      "replenishment_orders": 352,
+      "empty_storage_locations": 2799
+    }
+  ]
+}
